@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Listen to Sarah’s Lake of Lights lesson at the original pace or with more time between instructions.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; form-action 'none'">
+  <title>Lake of Lights · Gold Academy Listening Room</title>
+  <link rel="stylesheet" href="room.css">
+  <script defer src="room.js"></script>
+</head>
+<body>
+<header><div class="mast">
+  <div class="brand"><span class="mark" aria-hidden="true">✳</span>Gold Academy</div>
+  <a href="https://paramvir.dev/academy/">Open Gold Academy<span aria-hidden="true"> ↗</span></a>
+</div></header>
+<main>
+  <div class="intro"><p class="section-name">Listening room</p><h1>Lake of Lights</h1>
+    <p>Follow the fountain’s curve across an Alpine lake.</p>
+  </div>
+  <div class="workbench">
+    <figure>
+      <div class="scene" role="img" aria-label="A fountain arcs over a mountain lake. One light marks its peak. A second light hangs above a wooden boat.">
+        <img class="landscape" src="media/lake.jpg" alt="" width="1120" height="747">
+        <canvas aria-hidden="true"></canvas>
+        <img class="boat" src="media/ferry.webp" alt="" width="320" height="120">
+      </div>
+      <figcaption><span class="light-key" aria-hidden="true"></span>The two lights mark points on the stream.</figcaption>
+    </figure>
+    <section class="player" aria-labelledby="player-heading">
+      <h2 id="player-heading">Listen with Sarah</h2>
+      <p>Choose how much time you’d like between instructions.</p>
+      <fieldset><legend>Instruction pace</legend>
+        <div class="paces">
+          <label><input type="radio" name="pace" value="original" checked><span>Original</span></label>
+          <label><input type="radio" name="pace" value="paced"><span>Longer pauses</span></label>
+        </div>
+      </fieldset>
+      <div class="progress"><label for="position">Playback position</label><output id="clock" for="position">0:00 / 0:12</output></div>
+      <input id="position" type="range" min="0" max="11.6" step="0.1" value="0" aria-valuetext="0 seconds of 12">
+      <div class="transport">
+        <button class="primary" id="play" type="button"><span class="action-icon" aria-hidden="true"></span><span id="action">Play</span></button>
+        <button id="replay" type="button" disabled><span aria-hidden="true">↺</span>Replay</button>
+      </div>
+      <p class="feedback" id="status" role="status"></p>
+      <small>Voice by Sarah, recorded with ElevenLabs.</small>
+      <audio preload="none"></audio>
+    </section>
+  </div>
+  <section class="transcript" aria-labelledby="caption-heading"><h2 id="caption-heading">Transcript</h2>
+    <p id="caption"><span>See the two lights over the water?</span> <span>Bring the top of your stream to the first light.</span> <span>Then change its curve until the water passes through the second.</span> <span>How high will it be when it reaches the boat?</span></p>
+    <noscript><p>Listen to the <a href="media/sarah-original.mp3">original recording</a> or the <a href="media/sarah-paced.mp3">recording with longer pauses</a>.</p></noscript>
+  </section>
+</main>
+</body>
+</html>
