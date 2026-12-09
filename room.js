@@ -1,6 +1,8 @@
 'use strict';
 
-const takes = {
+const takes = document.body.dataset.lesson === 'rover'
+  ? { original: {file: '../media/mission-rhythm-rover-6-0-0-79c9ecf0343a.mp3', duration: 7.12, starts: [0, 2.26, 4.93]} }
+  : {
   original: {file: 'media/sarah-original.mp3', duration: 11.6, starts: [0, 2.05, 4.99, 9.21]},
   paced: {file: 'media/sarah-paced.mp3', duration: 14.4, starts: [0, 2.75, 6.79, 12.01]},
 };
@@ -30,6 +32,7 @@ function updateClock() {
 }
 
 function drawWater() {
+  if (!canvas) return;
   const ctx = canvas.getContext('2d');
   if (!ctx || !canvas.width) return;
   const w = canvas.width, h = canvas.height;
@@ -143,12 +146,13 @@ position.oninput = () => {
   paintTime();
 };
 function resize() {
+  if (!canvas) return;
   const scale = Math.min(window.devicePixelRatio || 1, 2);
   canvas.width = Math.round(canvas.clientWidth * scale);
   canvas.height = Math.round(canvas.clientHeight * scale);
   drawWater();
 }
-new ResizeObserver(resize).observe(canvas);
+if (canvas) new ResizeObserver(resize).observe(canvas);
 motion.addEventListener('change', () => {
   cancelAnimationFrame(frame);
   if (running) follow(); else drawWater();

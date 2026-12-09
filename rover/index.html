@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hear George teach the changed Rhythm Rover score and follow its three beats.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; media-src 'self'; connect-src 'none'; form-action 'none'">
+  <title>Rhythm Rover · Gold Academy Listening Room</title>
+  <link rel="stylesheet" href="../room.css">
+  <link rel="stylesheet" href="score.css">
+  <script defer src="../room.js?lesson=rover"></script>
+</head>
+<body data-lesson="rover">
+<header><div class="mast">
+  <div class="brand"><span class="mark" aria-hidden="true">✳</span>Gold Academy</div>
+  <a href="https://paramvir.dev/academy/">Open Gold Academy<span aria-hidden="true"> ↗</span></a>
+</div></header>
+<main>
+  <div class="intro"><p class="section-name">Listening room</p><h1>Rhythm Rover</h1>
+    <p>Hear the next instruction, then try the changed rhythm.</p>
+  </div>
+  <div class="workbench">
+    <section class="player" aria-labelledby="player-heading">
+      <h2 id="player-heading">Listen with George</h2>
+      <div class="progress"><label for="position">Playback position</label><output id="clock" for="position">0:00 / 0:07</output></div>
+      <input id="position" type="range" min="0" max="7.12" step="0.1" value="0" aria-valuetext="0 seconds of 7">
+      <div class="transport">
+        <button class="primary" id="play" type="button"><span class="action-icon" aria-hidden="true"></span><span id="action">Play</span></button>
+        <button id="replay" type="button" disabled><span aria-hidden="true">↺</span>Replay</button>
+      </div>
+      <p class="feedback" id="status" role="status"></p>
+      <small>Voice by George, recorded with ElevenLabs.</small>
+      <audio preload="none"></audio>
+    </section>
+    <figure class="score">
+      <div class="score-card">
+        <h2>First score</h2>
+        <ol aria-label="First score"><li class="clap">Clap</li><li class="rest">Rest</li><li class="tap">Tap</li></ol>
+        <h2>New score</h2>
+        <ol aria-label="New score"><li class="rest">Rest</li><li class="clap">Clap</li><li class="tap">Tap</li></ol>
+      </div>
+      <figcaption>A rest is one quiet beat.</figcaption>
+    </figure>
+  </div>
+  <section class="transcript" aria-labelledby="caption-heading"><h2 id="caption-heading">Transcript</h2>
+    <p id="caption"><span>Change the order of the beat.</span> <span>The first two beats have traded places.</span> <span>Build the new score shown below.</span></p>
+    <noscript><p><a href="../media/mission-rhythm-rover-6-0-0-79c9ecf0343a.mp3">Play the recording</a></p></noscript>
+  </section>
+  <nav class="more-lessons" aria-label="More lessons"><span>Also in the listening room</span><a href="../">Lake of Lights</a></nav>
+</main>
+</body></html>

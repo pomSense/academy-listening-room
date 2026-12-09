@@ -1,0 +1,12 @@
+.workbench{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)}
+@media(max-width:800px){.workbench{grid-template-columns:1fr}}
+.score-card{color:#f5f9ff;background:#172f57;border-radius:17px;padding:clamp(1rem,4vw,2.25rem)}
+.score h2{font-size:1rem;font-weight:600;line-height:1.5;letter-spacing:0}
+.score ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;padding:0;margin:.5rem 0 1.4rem;list-style:none}
+.score ol:last-child{margin-bottom:0}
+.score li{display:grid;justify-items:center;align-content:center;gap:.5rem;min-height:clamp(60px,7vw,86px);border:1px solid #7393b7;border-radius:9px;font-weight:650;line-height:1.15}
+.score ol:last-child li{background:#e7f1ff;color:#16395c;border-color:#e7f1ff}
+.score li::before{content:"";display:block;height:14px;width:30px}
+.score .clap::before{transform:skewX(-15deg);background:linear-gradient(90deg,transparent 2px,currentColor 2px 7px,transparent 7px 12px,currentColor 12px 17px,transparent 17px 22px,currentColor 22px 27px,transparent 27px)}
+.score .rest::before{background:linear-gradient(transparent 6px,currentColor 6px 9px,transparent 9px)}
+.score .tap::before{background:radial-gradient(circle at center,currentColor 0 6px,transparent 7px)}

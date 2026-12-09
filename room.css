@@ -18,3 +18,5 @@ fieldset{border:0;margin:0;padding:0}legend,.progress label{font-weight:620;font
 @media(max-width:800px){.mast,main{width:min(660px,calc(100% - 40px))}.mast{min-height:64px}.workbench{grid-template-columns:1fr;gap:1.35rem}.transcript{grid-template-columns:1fr;gap:.55rem}.scene{aspect-ratio:1.95}.player{max-width:none}.intro h1{margin:.13em 0}.player>p:first-of-type{margin-bottom:1rem}main{padding:28px 0 2.6rem}}
 @media(max-width:390px){.mast,main{width:calc(100% - 28px)}.mast{gap:8px}.brand{font-size:1rem}.mast a{font-size:.85rem}.mark{width:31px;height:31px;font-size:25px}}
 @media(forced-colors:active){.paces input:checked+span{outline:2px solid Highlight}.transcript span.active{text-decoration:underline}.primary.running .action-icon{background:ButtonText}}
+
+.more-lessons{display:flex;align-items:baseline;flex-wrap:wrap;gap:.5rem 1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid #dce4ee;line-height:1.5}.more-lessons span{color:#485c73}.more-lessons a{font-weight:650}
